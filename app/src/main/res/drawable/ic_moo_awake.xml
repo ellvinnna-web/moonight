@@ -1,0 +1,146 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Brighter purple-cream aura when awake -->
+    <path
+        android:fillColor="#308B7CF6"
+        android:pathData="M100,14 A86,86 0 1,0 100,186 A86,86 0 1,0 100,14 Z" />
+
+    <!-- Cheerful wake-up sparkles -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M34,42 L36.5,49 L43.5,51.5 L36.5,54 L34,61 L31.5,54 L24.5,51.5 L31.5,49 Z" />
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M152,36 L154.5,43 L161.5,45.5 L154.5,48 L152,55 L149.5,48 L142.5,45.5 L149.5,43 Z" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:fillAlpha="0.85"
+        android:pathData="M168,72 L169.5,76 L173.5,77.5 L169.5,79 L168,83 L166.5,79 L162.5,77.5 L166.5,76 Z" />
+
+    <!-- Crescent Moon cradle -->
+    <path
+        android:fillColor="#8B7CF6"
+        android:pathData="M30,104 C28,158 72,184 122,174 C160,166 182,132 174,90 C162,124 134,142 100,140 C66,138 44,124 30,104 Z" />
+    <path
+        android:fillColor="#C4B5FD"
+        android:fillAlpha="0.6"
+        android:pathData="M36,112 C48,132 72,144 102,146 C134,148 158,132 170,104 C158,132 132,150 98,150 C68,150 45,134 36,112 Z" />
+
+    <!-- Moo's tail perky along the crescent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M142,124 C168,124 166,148 138,148 C124,148 115,142 110,138"
+        android:strokeColor="#F3E2C6"
+        android:strokeLineCap="round"
+        android:strokeWidth="12" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M108,138 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+
+    <!-- Moo's curled body -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M62,116 C62,88 92,80 124,88 C150,94 156,116 144,132 C130,146 84,146 66,132 C61,128 62,122 62,116 Z" />
+    <path
+        android:fillColor="#F0DEC2"
+        android:fillAlpha="0.65"
+        android:pathData="M72,128 C92,138 128,138 143,126 C138,138 122,144 100,143 C84,142 74,136 72,128 Z" />
+
+    <!-- Tucked paw -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M78,128 C78,122 86,120 92,124 C96,127 95,134 88,135 C81,136 78,132 78,128 Z"
+        android:strokeColor="#DEC9AA"
+        android:strokeWidth="1.5" />
+
+    <!-- Left pointed ear -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M53,79 L47,41 L76,60 Z"
+        android:strokeColor="#FFF4E0"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#F4B7A6"
+        android:pathData="M55,73 L51,48 L70,61 Z" />
+
+    <!-- Right pointed ear -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M96,59 L118,40 L120,77 Z"
+        android:strokeColor="#FFF4E0"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#F4B7A6"
+        android:pathData="M100,61 L114,48 L115,71 Z" />
+
+    <!-- Moo's round head -->
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M50,83 C50,61 66,51 86,51 C106,51 122,63 122,83 C122,103 106,113 86,113 C66,113 50,103 50,83 Z" />
+
+    <!-- Forehead tufts -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M81,54 L81,61 M87,53 L87,62 M93,54 L93,60"
+        android:strokeColor="#E6CFAF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- Rosy cheeks -->
+    <path
+        android:fillColor="#F4A5B5"
+        android:fillAlpha="0.6"
+        android:pathData="M61,92 m-6,0 a6,4 0 1,0 12,0 a6,4 0 1,0 -12,0" />
+    <path
+        android:fillColor="#F4A5B5"
+        android:fillAlpha="0.6"
+        android:pathData="M111,92 m-6,0 a6,4 0 1,0 12,0 a6,4 0 1,0 -12,0" />
+
+    <!-- Wide open awake eyes with catchlights -->
+    <path
+        android:fillColor="#151A3E"
+        android:pathData="M70,81 m-6.5,0 a6.5,7 0 1,0 13,0 a6.5,7 0 1,0 -13,0" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M67.5,78.5 m-2.3,0 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:fillAlpha="0.7"
+        android:pathData="M72.5,83.5 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0" />
+
+    <path
+        android:fillColor="#151A3E"
+        android:pathData="M102,81 m-6.5,0 a6.5,7 0 1,0 13,0 a6.5,7 0 1,0 -13,0" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:pathData="M99.5,78.5 m-2.3,0 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+    <path
+        android:fillColor="#FFF4E0"
+        android:fillAlpha="0.7"
+        android:pathData="M104.5,83.5 m-1.1,0 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0" />
+
+    <!-- Tiny pink nose and happy smile -->
+    <path
+        android:fillColor="#F08D9A"
+        android:pathData="M83,89 L89,89 L86,93 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M86,93 L86,95 M81,96 Q83.5,99 86,95 Q88.5,99 91,96"
+        android:strokeColor="#2A2550"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.1" />
+
+    <!-- Whiskers -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M56,87 L44,85 M56,93 L45,95 M116,87 L128,85 M116,93 L127,95"
+        android:strokeColor="#D8C2A2"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+</vector>

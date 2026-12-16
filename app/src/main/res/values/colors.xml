@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="moonight_bg_top">#0B1026</color>
+    <color name="moonight_bg_bottom">#1B1F4B</color>
+    <color name="moonight_accent">#8B7CF6</color>
+    <color name="moonight_cream">#FFF4E0</color>
+</resources>

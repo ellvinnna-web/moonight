@@ -1,0 +1,6 @@
+{
+  "name": "Moonight",
+  "description": "Aplikasi sleep tracker dan alarm bertema malam untuk mahasiswa — Your night, Your Rhythm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
