@@ -249,6 +249,11 @@
     <string name="sound_yt_error">Gagal memuat pencarian YouTube: %1$s</string>
     <string name="sound_yt_close_player">Tutup Pemutar</string>
     <string name="sound_yt_playing_badge">YouTube: %1$s</string>
+    <string name="sound_yt_player_loading">Memuat pemutar YouTube…</string>
+    <string name="sound_yt_embed_restricted">Video musik ini dibatasi pemilik hak cipta agar tidak diputar di luar aplikasi YouTube (Kode %1$d).</string>
+    <string name="sound_yt_player_failed">Pemutar YouTube gagal dimuat. Periksa koneksi internet atau buka langsung di YouTube.</string>
+    <string name="sound_yt_open_external">Buka di YouTube</string>
+    <string name="sound_yt_retry">Coba Lagi</string>
 
     <!-- About Screen -->
     <string name="about_title">Tentang Aplikasi</string>
