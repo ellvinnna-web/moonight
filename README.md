@@ -25,7 +25,7 @@ Moonight (sebelumnya bernama Moonap) adalah aplikasi Android untuk membantu peng
 
 ## Cara memasang APK
 
-1. Unduh berkas APK dari [tautan APK].
+1. Unduh berkas APK dari [halaman Release](https://github.com/ellvinnna-web/moonight/releases/tag/v1.0.0).].
 2. Buka berkas di ponsel Android, lalu izinkan pemasangan dari sumber tersebut.
 3. Buka Moonight dan berikan izin notifikasi, alarm tepat waktu, dan mikrofon.
 
@@ -56,9 +56,10 @@ Moonight (sebelumnya bernama Moonap) adalah aplikasi Android untuk membantu peng
 | Suara relaksasi bawaan | Dihasilkan langsung oleh kode aplikasi | Aset proyek |
 | Video dan audio YouTube | Pemutar resmi YouTube | Milik pengunggah masing-masing |
 
-## Tim (Kelompok 2
+## Tim (Kelompok 2)
+| Nama | NIM |
+|---|---|
 | Bunga Elgaviyana | 251250000596 |
-| Tiara Yuliningtyas | 251250000573 | 
-| Jessica Widya Mega | 251250000595 | 
-| Bunga Elgaviyana | 251250000596 | 
-| Avrelya Evita Sari | 251250000611 | 
+| Tiara Yuliningtyas | 251250000573 |
+| Jessica Widya Mega | 251250000595 |
+| Avrelya Evita Sari | 251250000611 |
