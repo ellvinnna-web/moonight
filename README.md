@@ -25,7 +25,7 @@ Moonight (sebelumnya bernama Moonap) adalah aplikasi Android untuk membantu peng
 
 ## Cara memasang APK
 
-1. Unduh berkas APK dari [halaman Release](https://github.com/ellvinnna-web/moonight/releases/tag/v1.0.0).].
+1. Unduh berkas APK dari [halaman Release](https://github.com/ellvinnna-web/moonight/releases/tag/v1.0.0).
 2. Buka berkas di ponsel Android, lalu izinkan pemasangan dari sumber tersebut.
 3. Buka Moonight dan berikan izin notifikasi, alarm tepat waktu, dan mikrofon.
 
